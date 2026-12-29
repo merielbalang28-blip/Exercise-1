@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ACT Exercises - What Can JavaScript Do?">
+  <title>ACT Exercises | What Can JavaScript Do?</title>
+
+<style>
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+    background-color: #f4f6f8;
+    color: #222;
+  }
+
+  h2 {
+    color: #2c3e50;
+  }
+
+  p {
+    line-height: 1.5;
+    color: #444;
+  }
+
+  img {
+    display: block;
+    margin: 25px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    background-color: #fff;
+    padding: 10px;
+  }
+
+  button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+
+  button:hover {
+    background-color: #2980b9;
+  }
+
+  button:active {
+    background-color: #1c5d8c;
+  }
+</style>
+</head>
+<body>
+
+<h2>What Can JavaScript Do?</h2>
+
+<p>JavaScript can change HTML attribute values.</p>
+
+<p>In this case JavaScript changes the value of the src (source) attribute of an image.</p>
+
+<button onclick="document.getElementById('myImage').src=bulbOn">Turn on the light</button>
+
+<img id="myImage" src="" style="width:100px">
+
+<button onclick="document.getElementById('myImage').src=bulbOff">Turn off the light</button>
+
+<script>
+  // Bulb images (SVG files in this folder)
+  var bulbOn = "../images/bulb-on.svg";
+  var bulbOff = "../images/bulb-off.svg";
+
+  // Start with the light off
+  document.getElementById('myImage').src = bulbOff;
+</script>
+
+</body>
+</html>
